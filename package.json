@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure": "^3.33.0",
+    "allure-playwright": "^3.16.0"
+  },
+  "scripts": {}
+}
