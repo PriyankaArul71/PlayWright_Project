@@ -5,7 +5,7 @@ class Sauce {
     Username: Locator;
     Password: Locator;
     Submit: Locator;
-    assertion:Locator;
+    Assertion:Locator;
     Sort:Locator;
     AddtoCart:Locator;
     Cart:Locator;
@@ -26,7 +26,7 @@ class Sauce {
         this.Username = page.locator("//input[@id='user-name']")
         this.Password = page.locator("//input[@id='password']")
         this.Submit = page.locator("//input[@type='submit']")
-        this.assertion=page.locator("//div[text()='Swag Labs']")
+        this.Assertion=page.locator("//div[text()='Swag Labs']")
         this.Sort = page.locator("//select[@aria-label='Sort products']")
         this.AddtoCart = page.locator("//div[@data-test='inventory-item-name']/../../..//button")
         this.Cart = page.locator("//div[@id='shopping_cart_container']")
