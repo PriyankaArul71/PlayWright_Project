@@ -1,13 +1,11 @@
 {
-    "firstname":"test",
-    "editname":"tester",
-    "lastname":"tester123",
-    "empid":"575757",
-    "leavename":"Test123 Workshop 6666",
-    "JoblistURL":"https://opensource-demo.orangehrmlive.com/web/index.php/admin/viewJobTitleList",
-    "jobname":"Qa Playwright Automation 4664",
-    "LeavelistURL":"https://opensource-demo.orangehrmlive.com/web/index.php/leave/leaveTypeList",
-    "EmployeeListURL":"https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewEmployeeList",
-    "dashboardURL":"https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index",
-    "PersonalDetailsURL":"pim/viewPersonalDetails/empNumber/"
+"url":"https://www.saucedemo.com/",
+"username":"standard_user",
+"password":"secret_sauce",
+"assertion":"https://www.saucedemo.com/inventory.html",
+"sorting":"Price (low to high)",
+"firstname":"Priya",
+"lastname":"Arul",
+"postalCode":"123456",
+"message":"Thank you for your order!"
 }
