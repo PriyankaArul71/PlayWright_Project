@@ -18,6 +18,7 @@ class Sauce {
     ThankYouMessage:Locator;
     Logoutmenu:Locator;
     Logout:Locator;
+    Assertion:Locator;
 
      constructor(page: Page) {
 
@@ -25,6 +26,7 @@ class Sauce {
         this.Username = page.locator("//input[@id='user-name']")
         this.Password = page.locator("//input[@id='password']")
         this.Submit = page.locator("//input[@type='submit']")
+        this.Assertion = page.locator("//div[@class='app_logo']")
         this.Sort = page.locator("//select[@aria-label='Sort products']")
         this.AddtoCart = page.locator("//div[@data-test='inventory-item-name']/../../..//button")
         this.Cart = page.locator("//div[@id='shopping_cart_container']")
