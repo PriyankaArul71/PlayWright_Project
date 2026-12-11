@@ -52,6 +52,9 @@ class Sauce {
         await this.Submit.click()
 
     }
+    async assertion(option:string){
+await this.Assertion.click()
+    }
      async sort(option:string){
 await this.Sort.selectOption(option)
     }
