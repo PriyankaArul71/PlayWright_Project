@@ -5,6 +5,7 @@ class Sauce {
     Username: Locator;
     Password: Locator;
     Submit: Locator;
+    Assertion:Locator;
     Sort:Locator;
     AddtoCart:Locator;
     Cart:Locator;
@@ -18,7 +19,7 @@ class Sauce {
     ThankYouMessage:Locator;
     Logoutmenu:Locator;
     Logout:Locator;
-    Assertion:Locator;
+    
 
      constructor(page: Page) {
 
